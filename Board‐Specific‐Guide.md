@@ -89,8 +89,8 @@ Base models with different levels of compatibility:
 
 ## SD Card Compatibility
 
-- Fully supported on **CYD boards** and **Cardputer**.
-- Not supported on **Marauder V6**,**Awok** variants, and **Generic ESP32** builds.
+- Fully supported on **Generic ESP32** builds.
+- Not supported on **Marauder V6**,**Awok** variants
 - For latest compatibility updates, check [Discord](https://discord.gg/5cyNmUMgwh) announcements.
 
 ## ⚠️ Known Limitations
