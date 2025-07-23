@@ -79,6 +79,7 @@ Base models with different levels of compatibility:
 - **Cardputer**: 240x135
 - **AwokMini**: 128x128 with joystick control
 - **Marauder V6 / AwokDual**: 240x320 with touchscreen
+- **Supported LilyGo Devices see https://github.com/jaylikesbunda/Ghost_ESP/wiki/Board%E2%80%90Specific%E2%80%90Guide#lilygo-devices**
 
 ### Feature Notes
 
