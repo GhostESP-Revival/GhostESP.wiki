@@ -6,7 +6,7 @@ This guide helps you identify your board type and start using GhostESP firmware.
 
 ## LilyGo Devices
 
-- LilyGo TEmbed C1101
+- **LilyGo TEmbed C1101**
 - LilyGo S3 TWatch
 - LilyGo TDeck (coming soon)
 
