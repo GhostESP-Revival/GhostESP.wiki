@@ -4,6 +4,13 @@ This guide helps you identify your board type and start using GhostESP firmware.
 
 ## 🔍 Identifying Your Board
 
+## LilyGo Devices
+
+- LilyGo TEmbed C1101
+- LilyGo S3 TWatch
+- LilyGo TDeck (coming soon)
+
+
 ### CYD (Cheap Yellow Display) Boards
 
 CYD boards are easily recognizable with their yellow color and built-in display.  
