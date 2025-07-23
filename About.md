@@ -20,6 +20,7 @@ The following ESP32 models are officially supported:
 - **AwokMini**: 128x128 display with joystick for navigation
 - **Awok ESP32 v5**
 - **LilyGo T-Watch S3**
+- ** LilyGo TEmbed C1101**
 
 ### Generic Boards
 
