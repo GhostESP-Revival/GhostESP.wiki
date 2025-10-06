@@ -40,7 +40,7 @@
 - <code>attack -e</code>  
   Start EAPOL logoff attack
 
-- <code>attack -s</code>  
+- <code>attack -s &lt;password&gt;</code>  
   Start SAE flood attack (ESP32-C5/C6 only)
 
 - <code>stopdeauth</code>  
@@ -220,6 +220,12 @@
 - <code>setrgbpins &lt;red&gt; &lt;green&gt; &lt;blue&gt;</code>  
   Change RGB LED pins
 
+- <code>setneopixelbrightness &lt;0-100&gt;</code>
+  Set the maximum neopixel brightness (percent). Example: `setneopixelbrightness 50`
+
+- <code>getneopixelbrightness</code>
+  Show the current saved neopixel max brightness (percent).
+
 - <code>sd_config</code>  
   Show current SD GPIO pin configuration
 
@@ -258,11 +264,17 @@
 <details>
 <summary><strong>Utilities</strong></summary>
 
-- <code>scanports local [-C/-A/start_port-end_port]</code>  
+- <code>scanports local</code>  
   Scan ports on local subnet
 
-- <code>scanports [IP] [-C/-A/start_port-end_port]</code>  
+- <code>scanports [IP] [start_port-end_port (OPTIONAL)]</code>  
   Scan ports on a specific IP
+
+- <code>scanarp</code>  
+  Perform ARP scan on local network to discover active hosts
+
+- <code>scanssh [IP]</code>  
+  Perform SSH scan on a specific IP
 
 - <code>congestion</code>  
   Display Wi-Fi channel congestion chart
